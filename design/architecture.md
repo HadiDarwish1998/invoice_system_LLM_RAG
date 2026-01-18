@@ -54,4 +54,4 @@ The orchestrator that manages the communication between the user, the database, 
 
 * **Local Storage vs. Cloud:** **ChromaDB** was chosen for zero-latency local operations and ease of setup for take-home evaluations. This avoids the overhead of managing cloud database credentials and network latency during processing.
 
-* **Model Selection:** **gemini-1.5-flash** was selected over 1.5-pro for its superior speed and massive context window. These factors are critical for handling multi-page invoice processing in a cost-effective and time-efficient manner.
+* **Model Selection:** **gemini-2.5-flash** was selected over 2.5-pro for its superior speed and massive context window. These factors are critical for handling multi-page invoice processing in a cost-effective and time-efficient manner.

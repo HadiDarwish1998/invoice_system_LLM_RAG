@@ -53,5 +53,5 @@ Traditional software testing isn't enough for AI.
 
 ## 5. Trade-offs & Limitations
 
-* **Free Tier Constraints:** We opted for `gemini-1.5-flash` to maintain a free-of-charge solution. While very fast, a higher-tier model (like Pro) might offer slightly better table reasoning for extremely distorted scans.
+* **Free Tier Constraints:** We opted for `gemini-2.5-flash` to maintain a free-of-charge solution. While very fast, a higher-tier model (like Pro) might offer slightly better table reasoning for extremely distorted scans.
 * **Local Vector DB:** We used **ChromaDB (Local)** for simplicity and speed. For a distributed enterprise system, a cloud-native DB like Pinecone or Weaviate would be the next logical step.
