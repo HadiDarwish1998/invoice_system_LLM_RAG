@@ -1,0 +1,902 @@
+[
+    {
+        "item_code": "PART-1000",
+        "description": "System Patching - Instance 0",
+        "delivery_date": "2024-03-06",
+        "quantity": 10,
+        "unit_price": 128,
+        "total_amount": 1280,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1001",
+        "description": "Cloud Support - Instance 1",
+        "delivery_date": "2024-03-19",
+        "quantity": 8,
+        "unit_price": 484,
+        "total_amount": 3872,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1002",
+        "description": "Consultancy - Instance 2",
+        "delivery_date": "2024-03-14",
+        "quantity": 1,
+        "unit_price": 163,
+        "total_amount": 163,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1003",
+        "description": "System Patching - Instance 3",
+        "delivery_date": "2024-03-25",
+        "quantity": 4,
+        "unit_price": 98,
+        "total_amount": 392,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1004",
+        "description": "System Patching - Instance 4",
+        "delivery_date": "2024-03-23",
+        "quantity": 5,
+        "unit_price": 108,
+        "total_amount": 540,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1005",
+        "description": "Maintenance - Instance 5",
+        "delivery_date": "2024-03-27",
+        "quantity": 8,
+        "unit_price": 446,
+        "total_amount": 3568,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1006",
+        "description": "Cloud Support - Instance 6",
+        "delivery_date": "2024-03-21",
+        "quantity": 8,
+        "unit_price": 163,
+        "total_amount": 1304,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1007",
+        "description": "Maintenance - Instance 7",
+        "delivery_date": "2024-03-07",
+        "quantity": 9,
+        "unit_price": 240,
+        "total_amount": 2160,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1008",
+        "description": "System Patching - Instance 8",
+        "delivery_date": "2024-03-05",
+        "quantity": 1,
+        "unit_price": 464,
+        "total_amount": 464,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1009",
+        "description": "Cloud Support - Instance 9",
+        "delivery_date": "2024-03-19",
+        "quantity": 7,
+        "unit_price": 430,
+        "total_amount": 3010,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1010",
+        "description": "Maintenance - Instance 10",
+        "delivery_date": "2024-03-16",
+        "quantity": 2,
+        "unit_price": 385,
+        "total_amount": 770,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1011",
+        "description": "Maintenance - Instance 11",
+        "delivery_date": "2024-03-04",
+        "quantity": 6,
+        "unit_price": 209,
+        "total_amount": 1254,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1012",
+        "description": "System Patching - Instance 12",
+        "delivery_date": "2024-03-04",
+        "quantity": 1,
+        "unit_price": 174,
+        "total_amount": 174,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1013",
+        "description": "Cloud Support - Instance 13",
+        "delivery_date": "2024-03-27",
+        "quantity": 6,
+        "unit_price": 192,
+        "total_amount": 1152,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1014",
+        "description": "Maintenance - Instance 14",
+        "delivery_date": "2024-03-18",
+        "quantity": 2,
+        "unit_price": 350,
+        "total_amount": 700,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1015",
+        "description": "Maintenance - Instance 15",
+        "delivery_date": "2024-03-13",
+        "quantity": 2,
+        "unit_price": 137,
+        "total_amount": 274,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1016",
+        "description": "Cloud Support - Instance 16",
+        "delivery_date": "2024-03-28",
+        "quantity": 1,
+        "unit_price": 133,
+        "total_amount": 133,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1017",
+        "description": "Consultancy - Instance 17",
+        "delivery_date": "2024-03-05",
+        "quantity": 3,
+        "unit_price": 145,
+        "total_amount": 435,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1018",
+        "description": "Cloud Support - Instance 18",
+        "delivery_date": "2024-03-20",
+        "quantity": 2,
+        "unit_price": 188,
+        "total_amount": 376,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1019",
+        "description": "Cloud Support - Instance 19",
+        "delivery_date": "2024-03-13",
+        "quantity": 6,
+        "unit_price": 222,
+        "total_amount": 1332,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1020",
+        "description": "System Patching - Instance 20",
+        "delivery_date": "2024-03-03",
+        "quantity": 9,
+        "unit_price": 70,
+        "total_amount": 630,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1021",
+        "description": "System Patching - Instance 21",
+        "delivery_date": "2024-03-13",
+        "quantity": 4,
+        "unit_price": 217,
+        "total_amount": 868,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1022",
+        "description": "System Patching - Instance 22",
+        "delivery_date": "2024-03-15",
+        "quantity": 6,
+        "unit_price": 165,
+        "total_amount": 990,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1023",
+        "description": "Consultancy - Instance 23",
+        "delivery_date": "2024-03-14",
+        "quantity": 5,
+        "unit_price": 89,
+        "total_amount": 445,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1024",
+        "description": "Cloud Support - Instance 24",
+        "delivery_date": "2024-03-25",
+        "quantity": 8,
+        "unit_price": 402,
+        "total_amount": 3216,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1025",
+        "description": "Maintenance - Instance 25",
+        "delivery_date": "2024-03-06",
+        "quantity": 4,
+        "unit_price": 340,
+        "total_amount": 1360,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1026",
+        "description": "System Patching - Instance 26",
+        "delivery_date": "2024-03-13",
+        "quantity": 6,
+        "unit_price": 417,
+        "total_amount": 2502,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1027",
+        "description": "Cloud Support - Instance 27",
+        "delivery_date": "2024-03-09",
+        "quantity": 9,
+        "unit_price": 54,
+        "total_amount": 486,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1028",
+        "description": "Maintenance - Instance 28",
+        "delivery_date": "2024-03-22",
+        "quantity": 9,
+        "unit_price": 198,
+        "total_amount": 1782,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1029",
+        "description": "Maintenance - Instance 29",
+        "delivery_date": "2024-03-19",
+        "quantity": 2,
+        "unit_price": 83,
+        "total_amount": 166,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1030",
+        "description": "Cloud Support - Instance 30",
+        "delivery_date": "2024-03-04",
+        "quantity": 6,
+        "unit_price": 284,
+        "total_amount": 1704,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1031",
+        "description": "Maintenance - Instance 31",
+        "delivery_date": "2024-03-17",
+        "quantity": 1,
+        "unit_price": 403,
+        "total_amount": 403,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1032",
+        "description": "Consultancy - Instance 32",
+        "delivery_date": "2024-03-11",
+        "quantity": 5,
+        "unit_price": 73,
+        "total_amount": 365,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1033",
+        "description": "System Patching - Instance 33",
+        "delivery_date": "2024-03-03",
+        "quantity": 8,
+        "unit_price": 417,
+        "total_amount": 3336,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1034",
+        "description": "Consultancy - Instance 34",
+        "delivery_date": "2024-03-01",
+        "quantity": 4,
+        "unit_price": 303,
+        "total_amount": 1212,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1035",
+        "description": "Maintenance - Instance 35",
+        "delivery_date": "2024-03-20",
+        "quantity": 8,
+        "unit_price": 120,
+        "total_amount": 960,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1036",
+        "description": "Maintenance - Instance 36",
+        "delivery_date": "2024-03-19",
+        "quantity": 1,
+        "unit_price": 107,
+        "total_amount": 107,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1037",
+        "description": "System Patching - Instance 37",
+        "delivery_date": "2024-03-16",
+        "quantity": 3,
+        "unit_price": 174,
+        "total_amount": 522,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1038",
+        "description": "System Patching - Instance 38",
+        "delivery_date": "2024-03-13",
+        "quantity": 5,
+        "unit_price": 146,
+        "total_amount": 730,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1039",
+        "description": "Maintenance - Instance 39",
+        "delivery_date": "2024-03-14",
+        "quantity": 4,
+        "unit_price": 469,
+        "total_amount": 1876,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1040",
+        "description": "Cloud Support - Instance 40",
+        "delivery_date": "2024-03-25",
+        "quantity": 8,
+        "unit_price": 63,
+        "total_amount": 504,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1041",
+        "description": "Consultancy - Instance 41",
+        "delivery_date": "2024-03-18",
+        "quantity": 8,
+        "unit_price": 248,
+        "total_amount": 1984,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1042",
+        "description": "Consultancy - Instance 42",
+        "delivery_date": "2024-03-28",
+        "quantity": 1,
+        "unit_price": 432,
+        "total_amount": 432,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1043",
+        "description": "Maintenance - Instance 43",
+        "delivery_date": "2024-03-26",
+        "quantity": 10,
+        "unit_price": 138,
+        "total_amount": 1380,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1044",
+        "description": "Cloud Support - Instance 44",
+        "delivery_date": "2024-03-23",
+        "quantity": 4,
+        "unit_price": 352,
+        "total_amount": 1408,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1045",
+        "description": "Maintenance - Instance 45",
+        "delivery_date": "2024-03-13",
+        "quantity": 10,
+        "unit_price": 296,
+        "total_amount": 2960,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1046",
+        "description": "Cloud Support - Instance 46",
+        "delivery_date": "2024-03-24",
+        "quantity": 7,
+        "unit_price": 405,
+        "total_amount": 2835,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1047",
+        "description": "Maintenance - Instance 47",
+        "delivery_date": "2024-03-24",
+        "quantity": 8,
+        "unit_price": 398,
+        "total_amount": 3184,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1048",
+        "description": "Cloud Support - Instance 48",
+        "delivery_date": "2024-03-21",
+        "quantity": 4,
+        "unit_price": 475,
+        "total_amount": 1900,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1049",
+        "description": "Consultancy - Instance 49",
+        "delivery_date": "2024-03-25",
+        "quantity": 9,
+        "unit_price": 435,
+        "total_amount": 3915,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1050",
+        "description": "System Patching - Instance 50",
+        "delivery_date": "2024-03-16",
+        "quantity": 5,
+        "unit_price": 469,
+        "total_amount": 2345,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1051",
+        "description": "Consultancy - Instance 51",
+        "delivery_date": "2024-03-14",
+        "quantity": 9,
+        "unit_price": 183,
+        "total_amount": 1647,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1052",
+        "description": "Maintenance - Instance 52",
+        "delivery_date": "2024-03-05",
+        "quantity": 7,
+        "unit_price": 290,
+        "total_amount": 2030,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1053",
+        "description": "Maintenance - Instance 53",
+        "delivery_date": "2024-03-23",
+        "quantity": 2,
+        "unit_price": 482,
+        "total_amount": 964,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1054",
+        "description": "System Patching - Instance 54",
+        "delivery_date": "2024-03-11",
+        "quantity": 6,
+        "unit_price": 329,
+        "total_amount": 1974,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1055",
+        "description": "Consultancy - Instance 55",
+        "delivery_date": "2024-03-15",
+        "quantity": 8,
+        "unit_price": 356,
+        "total_amount": 2848,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1056",
+        "description": "Consultancy - Instance 56",
+        "delivery_date": "2024-03-06",
+        "quantity": 5,
+        "unit_price": 232,
+        "total_amount": 1160,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1057",
+        "description": "Maintenance - Instance 57",
+        "delivery_date": "2024-03-13",
+        "quantity": 8,
+        "unit_price": 70,
+        "total_amount": 560,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1058",
+        "description": "Cloud Support - Instance 58",
+        "delivery_date": "2024-03-15",
+        "quantity": 7,
+        "unit_price": 272,
+        "total_amount": 1904,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1059",
+        "description": "Consultancy - Instance 59",
+        "delivery_date": "2024-03-20",
+        "quantity": 2,
+        "unit_price": 365,
+        "total_amount": 730,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1060",
+        "description": "Consultancy - Instance 60",
+        "delivery_date": "2024-03-21",
+        "quantity": 2,
+        "unit_price": 346,
+        "total_amount": 692,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1061",
+        "description": "System Patching - Instance 61",
+        "delivery_date": "2024-03-22",
+        "quantity": 10,
+        "unit_price": 166,
+        "total_amount": 1660,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1062",
+        "description": "Maintenance - Instance 62",
+        "delivery_date": "2024-03-09",
+        "quantity": 7,
+        "unit_price": 345,
+        "total_amount": 2415,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1063",
+        "description": "Maintenance - Instance 63",
+        "delivery_date": "2024-03-04",
+        "quantity": 10,
+        "unit_price": 231,
+        "total_amount": 2310,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1064",
+        "description": "System Patching - Instance 64",
+        "delivery_date": "2024-03-06",
+        "quantity": 10,
+        "unit_price": 380,
+        "total_amount": 3800,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1065",
+        "description": "System Patching - Instance 65",
+        "delivery_date": "2024-03-25",
+        "quantity": 5,
+        "unit_price": 254,
+        "total_amount": 1270,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1066",
+        "description": "Cloud Support - Instance 66",
+        "delivery_date": "2024-03-09",
+        "quantity": 2,
+        "unit_price": 407,
+        "total_amount": 814,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1067",
+        "description": "Cloud Support - Instance 67",
+        "delivery_date": "2024-03-21",
+        "quantity": 10,
+        "unit_price": 176,
+        "total_amount": 1760,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1068",
+        "description": "Cloud Support - Instance 68",
+        "delivery_date": "2024-03-08",
+        "quantity": 9,
+        "unit_price": 476,
+        "total_amount": 4284,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1069",
+        "description": "Maintenance - Instance 69",
+        "delivery_date": "2024-03-27",
+        "quantity": 7,
+        "unit_price": 186,
+        "total_amount": 1302,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1070",
+        "description": "System Patching - Instance 70",
+        "delivery_date": "2024-03-11",
+        "quantity": 3,
+        "unit_price": 486,
+        "total_amount": 1458,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1071",
+        "description": "Consultancy - Instance 71",
+        "delivery_date": "2024-03-25",
+        "quantity": 7,
+        "unit_price": 58,
+        "total_amount": 406,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1072",
+        "description": "Consultancy - Instance 72",
+        "delivery_date": "2024-03-16",
+        "quantity": 2,
+        "unit_price": 260,
+        "total_amount": 520,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1073",
+        "description": "Maintenance - Instance 73",
+        "delivery_date": "2024-03-20",
+        "quantity": 2,
+        "unit_price": 355,
+        "total_amount": 710,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1074",
+        "description": "Cloud Support - Instance 74",
+        "delivery_date": "2024-03-26",
+        "quantity": 6,
+        "unit_price": 476,
+        "total_amount": 2856,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1075",
+        "description": "System Patching - Instance 75",
+        "delivery_date": "2024-03-19",
+        "quantity": 5,
+        "unit_price": 266,
+        "total_amount": 1330,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1076",
+        "description": "Consultancy - Instance 76",
+        "delivery_date": "2024-03-05",
+        "quantity": 1,
+        "unit_price": 481,
+        "total_amount": 481,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1077",
+        "description": "System Patching - Instance 77",
+        "delivery_date": "2024-03-12",
+        "quantity": 4,
+        "unit_price": 57,
+        "total_amount": 228,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1078",
+        "description": "Consultancy - Instance 78",
+        "delivery_date": "2024-03-02",
+        "quantity": 6,
+        "unit_price": 352,
+        "total_amount": 2112,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1079",
+        "description": "Consultancy - Instance 79",
+        "delivery_date": "2024-03-21",
+        "quantity": 5,
+        "unit_price": 295,
+        "total_amount": 1475,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1080",
+        "description": "System Patching - Instance 80",
+        "delivery_date": "2024-03-05",
+        "quantity": 2,
+        "unit_price": 189,
+        "total_amount": 378,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1081",
+        "description": "System Patching - Instance 81",
+        "delivery_date": "2024-03-14",
+        "quantity": 10,
+        "unit_price": 488,
+        "total_amount": 4880,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1082",
+        "description": "Cloud Support - Instance 82",
+        "delivery_date": "2024-03-12",
+        "quantity": 7,
+        "unit_price": 85,
+        "total_amount": 595,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1083",
+        "description": "Consultancy - Instance 83",
+        "delivery_date": "2024-03-23",
+        "quantity": 9,
+        "unit_price": 381,
+        "total_amount": 3429,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1084",
+        "description": "System Patching - Instance 84",
+        "delivery_date": "2024-03-26",
+        "quantity": 3,
+        "unit_price": 219,
+        "total_amount": 657,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1085",
+        "description": "System Patching - Instance 85",
+        "delivery_date": "2024-03-12",
+        "quantity": 4,
+        "unit_price": 261,
+        "total_amount": 1044,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1086",
+        "description": "Consultancy - Instance 86",
+        "delivery_date": "2024-03-03",
+        "quantity": 9,
+        "unit_price": 199,
+        "total_amount": 1791,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1087",
+        "description": "System Patching - Instance 87",
+        "delivery_date": "2024-03-25",
+        "quantity": 4,
+        "unit_price": 479,
+        "total_amount": 1916,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1088",
+        "description": "Consultancy - Instance 88",
+        "delivery_date": "2024-03-01",
+        "quantity": 1,
+        "unit_price": 95,
+        "total_amount": 95,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1089",
+        "description": "Maintenance - Instance 89",
+        "delivery_date": "2024-03-16",
+        "quantity": 10,
+        "unit_price": 160,
+        "total_amount": 1600,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1090",
+        "description": "Consultancy - Instance 90",
+        "delivery_date": "2024-03-06",
+        "quantity": 4,
+        "unit_price": 160,
+        "total_amount": 640,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1091",
+        "description": "Cloud Support - Instance 91",
+        "delivery_date": "2024-03-07",
+        "quantity": 8,
+        "unit_price": 184,
+        "total_amount": 1472,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1092",
+        "description": "Consultancy - Instance 92",
+        "delivery_date": "2024-03-28",
+        "quantity": 3,
+        "unit_price": 250,
+        "total_amount": 750,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1093",
+        "description": "Consultancy - Instance 93",
+        "delivery_date": "2024-03-20",
+        "quantity": 3,
+        "unit_price": 225,
+        "total_amount": 675,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1094",
+        "description": "Cloud Support - Instance 94",
+        "delivery_date": "2024-03-24",
+        "quantity": 6,
+        "unit_price": 377,
+        "total_amount": 2262,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1095",
+        "description": "Consultancy - Instance 95",
+        "delivery_date": "2024-03-22",
+        "quantity": 7,
+        "unit_price": 93,
+        "total_amount": 651,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1096",
+        "description": "Consultancy - Instance 96",
+        "delivery_date": "2024-03-08",
+        "quantity": 5,
+        "unit_price": 251,
+        "total_amount": 1255,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1097",
+        "description": "Maintenance - Instance 97",
+        "delivery_date": "2024-03-27",
+        "quantity": 6,
+        "unit_price": 100,
+        "total_amount": 600,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1098",
+        "description": "Cloud Support - Instance 98",
+        "delivery_date": "2024-03-25",
+        "quantity": 1,
+        "unit_price": 474,
+        "total_amount": 474,
+        "invoice_id": "RXC-101"
+    },
+    {
+        "item_code": "PART-1099",
+        "description": "Maintenance - Instance 99",
+        "delivery_date": "2024-03-23",
+        "quantity": 4,
+        "unit_price": 174,
+        "total_amount": 696,
+        "invoice_id": "RXC-101"
+    }
+]
